@@ -14,7 +14,7 @@ class GeminiModelsTest {
             "models/gemini-2.5-flash-preview-tts", "models/text-embedding-004", "models/gemini-3-pro-preview",
             "models/gemini-2.5-flash-image", "models/gemini-flash-latest",
         )
-        assertEquals("gemini-2.5-flash", GeminiModels.pick(ids))
+        assertEquals("gemini-2.0-flash", GeminiModels.pick(ids))
     }
 
     @Test
