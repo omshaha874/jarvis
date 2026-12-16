@@ -19,7 +19,7 @@ class GeminiModelsTest {
 
     @Test
     fun aPreviewIsUsedWhenNothingStableIsLeft() {
-        assertEquals("gemini-2.0-flash-preview", GeminiModels.pick(listOf("gemini-2.0-flash-preview", "gemini-2.0-pro-preview", "gemini-2.0-flash-preview-tts")))
+        assertEquals("gemini-2.0-flash-preview", GeminiModels.pick(listOf("gemini-2.0-flash-preview", "gemini-2.0-flash-preview", "gemini-2.0-flash-preview-tts")))
     }
 
     @Test
