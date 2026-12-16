@@ -14,7 +14,7 @@ import java.util.concurrent.ConcurrentHashMap
  * same way. A model ID typed in by hand is used as it is while it works.
  */
 object GeminiModels {
-    const val AUTO = "auto"
+    const val AUTO = "gemini-2.0-flash"
 
     fun isAuto(model: String) = model.isBlank() || model.equals(AUTO, ignoreCase = true)
 
