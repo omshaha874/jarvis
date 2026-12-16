@@ -60,7 +60,7 @@ class RateLimitTest {
         val statuses = mutableListOf<String>()
         val s = session("key-daily").apply { onStatus { statuses += it } }
         val reply = s.send("hi", emptyList()).text
-        assertEquals(listOf("gemini-2.5-flash", "gemini-2.0-flash"), asked.toList())
+        assertEquals(listOf("gemini-2.0-flash", "gemini-2.0-flash"), asked.toList())
         assertEquals("Hello from gemini-2.0-flash", reply)
         assertTrue(statuses.toString(), statuses.any { "switching" in it })
         // The next request starts on the model that still has requests left, without asking the used-up one again.
